@@ -1,0 +1,40 @@
+---
+title: "Hamsa"
+pagetitle: "Hamsa — your iPhone as a headset for your Mac"
+description: "Take Mac calls with your iPhone held to your ear."
+description-meta: "Hamsa turns your iPhone into a headset for calls on your Mac: the meeting plays in the earpiece and your voice goes through the iPhone's call microphone."
+body-classes: prose-page
+resources:
+  - Hamsa-1.0.dmg
+  - hamsa-icon.png
+---
+
+![](hamsa-icon.png){width=96 fig-alt="Hamsa app icon"}
+
+Forgot your earphones? Hamsa lets you take Zoom, Slack, Google Meet and
+Teams calls on your Mac with your iPhone held to your ear, like a normal
+phone call.
+
+The meeting plays through the iPhone's earpiece, and your voice goes through
+its call microphone, with the same echo cancellation and noise suppression
+iPhone calls use. People hear you clearly in a busy café, and nobody around
+you hears the meeting.
+
+## How it works
+
+1. Install Hamsa on your Mac. Setup adds an audio device called **Hamsa**.
+2. Install Hamsa on your iPhone, open it and tap your Mac.
+3. Your Mac switches its microphone and speaker to Hamsa while the iPhone is
+   connected. Apps set to "Same as System" follow automatically; in others,
+   pick **Hamsa** in their audio settings.
+
+The iPhone and Mac connect directly to each other over Wi-Fi. They don't
+need to be on the same network, and it also works on your iPhone's hotspot.
+No account and no cloud: audio goes only between your two devices.
+
+## Download
+
+- **Mac** (macOS 14 or later): [Download Hamsa 1.0](Hamsa-1.0.dmg)
+- **iPhone** (iOS 17 or later): coming soon to the App Store
+
+[Support](support.qmd) · [Privacy](privacy.qmd)

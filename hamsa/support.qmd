@@ -1,0 +1,37 @@
+---
+title: "Hamsa support"
+pagetitle: "Hamsa — Support"
+description: "Help with the Hamsa iPhone and Mac apps"
+description-meta: "Help and contact for Hamsa, the app that turns your iPhone into a headset for Mac calls."
+body-classes: prose-page
+---
+
+Need help? Email [googlinghamza@gmail.com](mailto:googlinghamza@gmail.com)
+and include your iPhone model, iOS version and macOS version.
+
+## Common questions
+
+**My Mac doesn't appear on the iPhone.**
+Make sure Hamsa is running on the Mac (the ear icon in the menu bar) and that
+Wi-Fi is turned on on both devices. The first time, allow **Local Network**
+access when the iPhone asks; you can check it later in Settings › Privacy &
+Security › Local Network.
+
+**The meeting can't hear me, or I can't hear the meeting.**
+In the meeting app's audio settings, choose **Hamsa** as both the microphone
+and the speaker, or set both to "Same as System". On the Mac, click the ear
+icon and check that the iPhone shows as connected.
+
+**"Hamsa" doesn't show up as an audio device on the Mac.**
+Click the ear icon in the menu bar, then **More › Run Setup Again** and
+install the audio device. If it still doesn't appear, restart the Mac.
+
+**Does it work without Wi-Fi?**
+Wi-Fi needs to be turned on on both devices, but they don't need to join the
+same network. Hamsa also works over your iPhone's Personal Hotspot.
+
+**How do I remove Hamsa from my Mac?**
+Click the ear icon, choose **More › Uninstall Audio Device**, then quit Hamsa
+and move it to the Trash.
+
+[About Hamsa](index.qmd) · [Privacy policy](privacy.qmd)

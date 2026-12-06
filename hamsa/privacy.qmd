@@ -1,0 +1,51 @@
+---
+title: "Hamsa privacy policy"
+pagetitle: "Hamsa — Privacy policy"
+description: "Last updated 6 December 2026"
+description-meta: "Privacy policy for the Hamsa iPhone and Mac apps."
+body-classes: prose-page
+---
+
+Hamsa is made by Hamza Rabi. This policy covers the Hamsa app for iPhone and
+the Hamsa app for Mac.
+
+## The short version
+
+Hamsa doesn't collect, store or share any of your data. There is no account,
+no analytics, no advertising and no server.
+
+## Audio
+
+Hamsa passes call audio between your iPhone and your Mac while they are
+connected: the meeting's sound goes to your iPhone's earpiece, and your
+voice from the iPhone's microphone goes to your Mac. The audio travels
+directly between your two devices over your local or peer-to-peer Wi-Fi
+connection. It is never sent to us or to any third party, and it is never
+recorded or saved.
+
+## Permissions
+
+- **Microphone (iPhone and Mac):** to carry your voice and the meeting's
+  sound during a call.
+- **Local Network (iPhone and Mac):** to find and connect to your own Mac.
+- **Administrator password (Mac, during setup):** to install the Hamsa audio
+  device. Hamsa never sees or stores your password; macOS handles it.
+
+## Settings
+
+Hamsa remembers a few preferences on your devices, such as the last Mac you
+connected to and whether to reconnect automatically. These stay on your
+devices and are deleted when you delete the app.
+
+## Children
+
+Hamsa is not directed at children and collects no data from anyone.
+
+## Changes
+
+If this policy changes, the new version will be posted on this page with a
+new date.
+
+## Contact
+
+Questions: [googlinghamza@gmail.com](mailto:googlinghamza@gmail.com)
